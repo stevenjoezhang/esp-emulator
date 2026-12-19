@@ -73,6 +73,12 @@ Stop `bscontroller serve` after the run to finalize the captures in `/tmp/esp-bl
 | `radio0.pcapng`, `radio1.pcapng` | Packets transmitted by each controller and packets the PHY returned to it during reception. Open these in Wireshark to inspect individual radio packets. |
 | `ellisys.bttrp` | Transmissions from both controllers in one Ellisys trace. |
 
+## iPhone provisioning on Apple Silicon Macs
+
+The [NeoBridge example](../../tools/neo-mac-bridge/README.md) forwards the RainMaker Neo
+Switch provisioning service through CoreBluetooth and a Bumble virtual controller.
+Use it to exercise BLE provisioning from ESP RainMaker Home without a physical ESP32.
+
 ## Physical adapter (Linux)
 
 Forward HCI to a real Bluetooth adapter for phone interaction:
